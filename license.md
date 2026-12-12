@@ -150,6 +150,6 @@ administrador, y faltar el runtime de Visual C++.
 
 ---
 
-*Helldivers 2 · Actualizado 2026-12-11 · Compartido bajo licencia MIT*
+*Helldivers 2 · Actualizado 2026-12-12 · Compartido bajo licencia MIT*
 
-<!-- updated 2026-12-11 -->
+<!-- updated 2026-12-12 -->
